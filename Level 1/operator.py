@@ -84,15 +84,60 @@
 
 #Age Eligibility Challenge
 
-minimum_age = 18
-age = int(input("Enter your age: "))
-age_eligibility = age >= minimum_age
-age_not_eligibility = age < minimum_age
-age_greater_than = age > minimum_age
-age_equal_to_eligibility = age == minimum_age
-age_not_equal_to_eligibility = age != minimum_age
-print("You are eligible to vote:", age_eligibility)
-print("You are not eligible to vote:", age_not_eligibility)
-print("Your age is greater than the eligibility age:", age_greater_than)
-print("Your age is equal to the eligibility age:", age_equal_to_eligibility)
-print("Your age is not equal to the eligibility age:", age_not_equal_to_eligibility)
+# minimum_age = 18
+# age = int(input("Enter your age: "))
+# age_eligibility = age >= minimum_age
+# age_not_eligibility = age < minimum_age
+# age_greater_than = age > minimum_age
+# age_equal_to_eligibility = age == minimum_age
+# age_not_equal_to_eligibility = age != minimum_age
+# print("You are eligible to vote:", age_eligibility)
+# print("You are not eligible to vote:", age_not_eligibility)
+# print("Your age is greater than the eligibility age:", age_greater_than)
+# print("Your age is equal to the eligibility age:", age_equal_to_eligibility)
+# print("Your age is not equal to the eligibility age:", age_not_equal_to_eligibility)
+
+#logical operators are used to combine conditional statements. The basic logical operators in Python are:
+# and -> returns True if both statements are true
+# or -> returns True if at least one statement is true
+# not -> returns True if the statement is false, and False if the statement is true
+
+#and operator example
+# age = 20
+# has_id=True
+# is_eligible = age >= 18 and has_id
+# print("Is the person eligible to vote?", is_eligible)
+
+#or operator example
+# age = 15
+# has_id=True
+# is_eligible = age >= 18 or has_id
+# print("Is the person eligible to vote?", is_eligible)
+
+#not operator example
+# age = 20
+# has_id=False
+# is_eligible = not has_id
+# print("Is the person eligible to vote?", is_eligible)
+
+#Driving Eligibility
+
+# x=int(input("Enter your age: "))
+# has_license=input("Do you have a driving license? (yes/no): ")
+# is_eligible = x >= 18 and has_license.lower() == "yes"   #lower method is used so that when te user enters "Yes" or "YES" or "yEs" it will be converted to "yes" and the condition will be true.It makes the input case-insensitive.
+# print("Are you eligible to drive?", is_eligible)
+
+#Entry Permission
+
+# has_student_id=input("Do you have a student ID? (yes/no): ")
+# has_event_pass=input("Do you have an event pass? (yes/no): ")
+# is_eligible = has_student_id.lower() == "yes" or has_event_pass.lower() == "yes"
+# print("Are you eligible to enter the event?", is_eligible)
+
+#Student
+
+student = input("Are you a student? (yes/no): ")
+is_student = student.lower() == "yes"
+is_not_student = not is_student
+print("Is the person a student?", is_student)
+print("Is the person not a student?", is_not_student)
