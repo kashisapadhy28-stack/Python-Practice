@@ -5,6 +5,7 @@
 #syntax:
 # for variable in range(...):
     # repeated code
+
 #eg:for i in range(1, 6):   
            #  [range(start, stop)] / [range(stop)] / [range(start, stop, step)]
            # 1 → start, included
@@ -32,16 +33,13 @@
 #Range:
 
 #Even Numbers
-
 # for i in range(2,21,2):
 #     print(i)
 
 #Countdown
-
 # for i in range(10,0,-1):
 #     print(i)
 
 #Odd numbers in reverse
-
 for i in range(19,0,-2):
     print(i)
