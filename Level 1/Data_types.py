@@ -1,4 +1,4 @@
-#data types = A data type tells Python what kind of value is stored in a variable.Whole numbers, decimal numbers, text, and more. In Python, there are several built-in data types that you can use to store different kinds of data. 
+#Data types describe what kind of value is stored in a variable: whole numbers, decimal numbers, text, and more. Python provides several built-in data types for storing different kinds of data.
 
 #integer data type = whole numbers, both positive and negative, without any decimal point. In Python, you can create an integer variable by assigning a whole number to it. For example:
 age = 20
@@ -25,7 +25,7 @@ print("College:", college)
 print(type(name))
 print(type(college))
 
-#boolean data type = represents one of two values: True or False.Notice that the first letters must be capitalized. In Python, you can create a boolean variable by assigning either True or False to it. For example:
+#Boolean data type = represents one of two values: True or False. The first letters must be capitalized. In Python, you can create a boolean variable by assigning either True or False to it. For example:
 
 is_student = True
 is_graduated = False
