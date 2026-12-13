@@ -1,6 +1,15 @@
-#if condition1:          ← Level 1
-    # if condition2:      ← Level 2
-    #     print()         ← Level 3
+#Nested if-else means writing an if-else statement inside another if-else statement.
+#syntax:
+# if condition1:
+
+#     if condition2:
+#         statement1
+
+#     else:
+#         statement2
+
+# else:
+#     statement3
 
 # age = 20
 # has_id = True
@@ -10,7 +19,6 @@
 #         print("Entry allowed")
 
 #College Lab Entry
-
 # age = int(input("Enter yoyr age:"))
 # has_id = input("Do you have a college ID?(yes/no)?:").lower()
 
@@ -19,7 +27,6 @@
 #         print("Lab Entry allowed")
 
 #ATM Withdrawal
-
 # pin=1234
 # user_pin=int(input("Enter your Pin:"))
 # user_balance=int(input("Enter your Balance:"))
@@ -33,7 +40,6 @@
 #     print("Incorrect PIN.")
 
 #Student Exam Eligibility
-
 attendance=float(input("Enter you attendance percentage:"))
 fees=input("Have you paid your Fees?(yes/no)").lower()
 if attendance>=75:
